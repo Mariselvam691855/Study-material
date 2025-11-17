@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width", initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <script src="https://kit.fontawesome.com/e2b12b68d2.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    .ul li a{
+        text-decoration: none;
+    }
+    .container row service1 a{
+     text-decoration: none;
+    }
+</style>
+<body>
+
+      
+      <ul>
+        <li><a class="active" href="home.html"><i class="fas fa-laptop"></i>    Home</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+     
+    <div class="container">
+        <h1>Our Services</h1>
+        <div class="row">
+            <a href="oddcs3lsa.html"><div class="service1">
+               <i class="fas fa-laptop-code"></i>
+                <h2>19GE5M01-LIFE SKILLS AND APTITUDE</h2>
+              
+            </div></a>
+            <a href="oddcs3ipr.html"><div class="service2">
+                <i class="fas fa-charging-station"></i>
+                <h2>Intellectual Property Rights</h2>
+          
+            </div></a>
+            <a href="oddcs3mad.html"><div class="service3">
+                <i class="fas fa-plug"></i>
+                <h2>Mobile Application Development</h2>
+            </div></a>
+            <a href="oddcs3sadlab.html"><div class="service4">
+                <i class="fas fa-laptop"></i>
+                <h2>19CS5611/SYSTEM ANALYSIS AND DESIGN LABORATORY</h2>
+               
+            </div></a>
+            <a href="oddcs3pefe.html"><div class="service5">
+                <i class="far fa-building"></i>
+                <h2>19CS5101 / PROFESSIONAL ETHICS FOR ENGINEERS</h2>
+               
+            </div></a>
+            <a href="oddcs3toc.html"><div class="service6">
+                <i class="fas fa-cogs"></i>
+                <h2>TOC</h2>
+                
+            </div></a>
+            <a href="oddcs3cn.html"><div class="service1">
+                <i class="fas fa-laptop-code"></i>
+                 <h2>Computer Networks</h2>
+                 
+             </div></a>
+             <a href="oddcs3cnlab.html"><div class="service2">
+                 <i class="fas fa-charging-station"></i>
+                 <h2>Computer Networks Lab</h2>
+                 
+             </div></a>
+             <a href="oddcs3ip.html"><div class="service3">
+                 <i class="fas fa-plug"></i>
+                 <h2>19CS5701 - INTERNET PROGRAMMING</h2>
+             
+             </div></a>
+             <a href="oddcs3smm.html"><div class="service4">
+                 <i class="fas fa-laptop"></i>
+                 <h2>Social Media Marketing</h2>
+                 
+             </div></a>
+             
+             
+        </div>
+    </div> 
+    <script>
+        var myIndex = 0;
+        carousel();
+        
+        function carousel() {
+          var i;
+          var x = document.getElementsByClassName("mySlides");
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";  
+          }
+          myIndex++;
+          if (myIndex > x.length) {myIndex = 1}    
+          x[myIndex-1].style.display = "block";  
+          setTimeout(carousel, 3000);    
+        }
+        </script>
+        
+</body>
+</html>

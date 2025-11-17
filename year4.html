@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width", initial-scale=1.0">
+    <link rel="stylesheet" href="year1.css">
+    <script src="https://kit.fontawesome.com/e2b12b68d2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+      
+      <ul>
+        <li><a class="active" href="home.html"><i class="fas fa-laptop"></i>    Home</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+     
+    <div class="container">
+        <h1>YEAR</h1>
+        <div class="row">
+            <a href="C:\Users\DJ SAM\OneDrive\Desktop\project1\year\sem41.html"><div class="service1">
+                <i class="fas fa-laptop-code"></i>
+                <h2>I</h2>    
+            </div></a>
+            <a href="C:\Users\DJ SAM\OneDrive\Desktop\project1\year\sem42.html"><div class="service2">
+                <i class="fas fa-charging-station"></i>
+                <h2>II</h2>         
+            </div></a>
+            <a href="C:\Users\DJ SAM\OneDrive\Desktop\project1\year\sem43.html"><div class="service3">
+                <i class="fas fa-plug"></i>
+                <h2>III</h2>
+            </div></a>
+            <a href="C:\Users\DJ SAM\OneDrive\Desktop\project1\year\sem44.html"><div class="service4">
+                <i class="fas fa-laptop"></i>
+                <h2>IV</h2>
+            </div></a>
+           
+            
+        </div>
+    </div> 
+    <script>
+        var myIndex = 0;
+        carousel();
+        
+        function carousel() {
+          var i;
+          var x = document.getElementsByClassName("mySlides");
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";  
+          }
+          myIndex++;
+          if (myIndex > x.length) {myIndex = 1}    
+          x[myIndex-1].style.display = "block";  
+          setTimeout(carousel, 3000);    
+        }
+        </script>
+        
+</body>
+</html>

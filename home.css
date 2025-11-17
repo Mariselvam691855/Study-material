@@ -1,0 +1,281 @@
+.about{
+    height: 100px;
+    width: 100%;
+    background-color: #e4c308;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+body {
+    font-size: 22px;
+    background-image: url(cpu_wireframe-wallpaper-1920x1200.jpg);
+    
+  }
+  
+  
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(100, 91, 98);
+    position: -webkit-sticky; /* Safari */
+    position: sticky;
+    top: 0;
+    border-radius: 10px;
+   
+  }
+  
+  li {
+    float: left;
+  }
+  
+  li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    text-decoration: none;
+  }
+  
+  li a:hover {
+    background-color: rgb(250, 0, 0);
+  }
+  
+  .active {
+    background-color: #e4c308;
+  }
+.container{
+    width: 100%;
+    height: 650px;
+    padding: 0 10%;
+    margin-left: 30px;
+}
+.container h1{
+    text-align: center;
+    
+    margin-bottom: 60px;
+    font-weight: 600;
+    position: relative;
+    background-color: turquoise;
+    height: 70px;
+    width: 400px;
+    margin-top: 80px;
+    margin-left: 290px;
+    border-style: groove;
+    border-width: 8px;
+    border-radius: 10px;
+}
+.container h1::after{
+    content: '';
+    background: #303ef7;
+    width: 100px;
+    height: 5px;
+    position: absolute;
+    top: 60px;
+    left:50%;
+    transform: translateX(-50%);
+}
+.row{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+    grid-gap: 50px;
+}
+.service1{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.service2{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.service3{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.service4{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.service5{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.service6{
+    text-align: center;
+   
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    height: 190px;
+    width: 250px;
+    padding-top: 20px;
+    border-style: ridge;
+    border-width: 10px;
+    background-image: linear-gradient(to bottom right, rgb(238, 255, 0), rgb(255, 17, 0));
+}
+
+.service1 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service2 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service3 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service4 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service5 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service6 i{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.service1 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+.service2 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+.service3 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+.service4 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+.service5 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+.service6 h2{
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: darkblue;
+}
+
+
+.service1:hover{
+    background: rgb(39, 221, 22);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+.service1:hover i{
+    color: #fff;
+}
+.service2:hover i{
+    color: #fff;
+}
+.service3:hover i{
+    color: #fff;
+}
+.service4:hover i{
+    color: #fff;
+}
+.service5:hover i{
+    color: #fff;
+}
+.service6:hover i{
+    color: #fff;
+}
+.service2:hover{
+    background: rgb(221, 69, 22);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+.service3:hover{
+    background: rgb(221, 218, 22);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}.service4:hover{
+    background: rgb(22, 191, 221);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}.service5:hover{
+    background: rgb(52, 22, 221);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+.service6:hover{
+    background: rgb(221, 22, 171);
+    color: rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+
+
+
+.container .row a{
+    color: aqua;
+    text-decoration: none;
+}
